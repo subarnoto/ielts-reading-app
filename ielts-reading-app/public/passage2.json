@@ -1,0 +1,19 @@
+{
+  "title": "Passage 2",
+  "text": "This is a placeholder text for Passage 2. Replace it with your IELTS reading passage.",
+  "questions": [
+    {
+      "qId": "q1",
+      "questionText": "Which statement is true?",
+      "options": [
+        "True",
+        "False",
+        "Not Given"
+      ]
+    },
+    {
+      "qId": "q2",
+      "questionText": "Write your short answer:"
+    }
+  ]
+}
